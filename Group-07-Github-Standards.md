@@ -7,7 +7,8 @@ Create commit messages in the following format:
     * Include only the main changes in your commit in the message. E.g. 'Wrote method avoid() to ensure robot does not crash while navigating'
 
 
-Pull Requests:  
+Pull Requests:
+  
     * If you are working on a major feature create a separate branch for it
 
     * When the feature is complete, submit a pull request, with an appropriate message
